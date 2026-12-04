@@ -1,1 +1,168 @@
+# 🚀 JioSmart – My IoT Development Journey
+
+\<p align="center">
+&#x20; \<strong>Building a smarter way to monitor internet connectivity using IoT.\</strong>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Platform-ESP32--S3-blue?style=for-the-badge](https://img.shields.io/badge/Platform-ESP32--S3-blue?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/IDE-Arduino-00979D?style=for-the-badge](https://img.shields.io/badge/IDE-Arduino-00979D?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Project-IoT-orange?style=for-the-badge](https://img.shields.io/badge/Project-IoT-orange?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge)" />
+\</p>
+
+## 📖 About This Blog
+
+Welcome to the development blog of **JioSmart**, an experimental IoT project built to explore internet connectivity monitoring and portable network diagnostics.
+
+The project started with a simple problem: mobile internet connectivity inside my hostel room was not always reliable.
+
+I wanted to explore how an ESP32-S3 could help monitor Wi-Fi connectivity, display network information, and eventually support smarter internet monitoring.
+
+This repository documents my journey — from hardware connections and programming to testing, troubleshooting, and future development.
+
+## 🎯 Project Objectives
+
+- Monitor Wi-Fi connectivity using ESP32-S3.
+- Display connection status on an LCD.
+- Measure Wi-Fi signal strength (RSSI).
+- Build a portable system powered by a USB power bank.
+- Explore network latency and connectivity monitoring.
+- Develop a smarter network monitoring dashboard.
+
+## 🛠️ Hardware & Technologies
+
+| Component      | Purpose                     |
+| -------------- | --------------------------- |
+| ESP32-S3       | Main microcontroller        |
+| I2C LCD 16×2   | Display network information |
+| Jumper wires   | Hardware connections        |
+| USB power bank | Portable power              |
+| iPhone hotspot | Wi-Fi internet source       |
+| Arduino IDE    | Programming and flashing    |
+
+**Programming:** C/C++ with Arduino framework
+**Connectivity:** Wi-Fi
+**Display:** I2C LCD
+
+## ⚡ Current Implementation
+
+The first prototype successfully established a Wi-Fi connection between the ESP32-S3 and an iPhone hotspot.
+
+### Current features
+
+- ESP32-S3 firmware uploaded through Arduino IDE.
+- Wi-Fi connection established.
+- LCD connected through I2C.
+- Wi-Fi RSSI monitoring.
+- Initial portable power-bank setup exploration.
+
+**Initial Wi-Fi test:** Approximately -20 dBm RSSI.
+
+This value represents the Wi-Fi signal received by the ESP32 from the iPhone hotspot, not the cellular signal received by the iPhone from the Jio network.
+
+## 🔌 Hardware Connections
+
+| LCD Pin | ESP32-S3 Pin            |
+| ------- | ----------------------- |
+| GND     | GND                     |
+| VCC     | Suitable supply voltage |
+| SDA     | GPIO 6                  |
+| SCL     | GPIO 7                  |
+
+I2C address: `0x27`
+
+Check your particular LCD module's voltage requirements before connecting it.
+
+## 🧠 How JioSmart Works
+
+```text
+       Jio Mobile Network
+               |
+               v
+         iPhone Hotspot
+               |
+               v
+          Wi-Fi Signal
+               |
+               v
+          ESP32-S3
+               |
+               v
+           I2C LCD
+               |
+               v
+      Connection Monitoring
+```
+
+The ESP32-S3 monitors its Wi-Fi connection to the hotspot and displays network information.
+
+**Important:** JioSmart is currently a monitoring prototype. It does not amplify cellular signals or independently increase Jio mobile internet speed. Future improvements will focus on better network measurement and connectivity distribution.
+
+## 📚 Development Blog
+
+I will document the project development in stages:
+
+| Part | Development Topic                            |
+| ---- | -------------------------------------------- |
+| 01   | Project Idea and Problem Identification      |
+| 02   | Selecting the ESP32-S3                       |
+| 03   | LCD Wiring and I2C Configuration             |
+| 04   | Programming with Arduino IDE                 |
+| 05   | Connecting to the iPhone Hotspot             |
+| 06   | Understanding Wi-Fi RSSI                     |
+| 07   | Exploring Portable Power Bank Operation      |
+| 08   | Internet Connectivity and Latency Monitoring |
+| 09   | Future Dashboard Development                 |
+
+## 🚀 Future Roadmap
+
+- [x] ESP32-S3 initial programming
+- [x] LCD integration
+- [x] Wi-Fi connection
+- [x] Initial RSSI measurement
+- [x] Power-bank portability testing
+- [x] Internet availability monitoring
+- [ ] Network latency measurement
+- [ ] Packet-loss monitoring
+- [ ] Hotspot positioning analysis
+- [ ] Network monitoring dashboard
+- [ ] Intelligent network analysis
+
+## 💡 What I Am Learning
+
+Through JioSmart, I am gaining practical experience in:
+
+- Internet of Things (IoT)
+- Embedded systems
+- ESP32 development
+- Arduino programming
+- Wi-Fi networking
+- Signal strength analysis
+- Hardware interfacing
+- Real-world troubleshooting
+
+## 👨‍💻 Developer
+
+**Sanjai Rathinam**
+
+B.E. Computer Science and Engineering Student
+
+Interested in IoT, Cybersecurity, Networking, and Embedded Systems.
+
+- GitHub: [@SANJAIRATHINAM-R](https://github.com/SANJAIRATHINAM-R)
+- Project Repository: [JioSmart-IoT](https://github.com/SANJAIRATHINAM-R/JioSmart-IoT)
+
+## ⭐ Support
+
+If you find this project interesting, consider giving the repository a star ⭐.
+
+Follow the repository to see upcoming experiments, improvements, and development updates.
+
+---
+
+\<p align="center">
+&#x20; \<strong>Learn. Build. Test. Improve.\</strong>\<br/>
+&#x20; JioSmart – Exploring smarter internet monitoring through IoT.
+\</p>
 
